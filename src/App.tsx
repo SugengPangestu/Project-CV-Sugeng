@@ -31,8 +31,8 @@ function App() {
 
   const downloadCV = () => {
     const link = document.createElement('a');
-    link.href = '/cv/CV ATS Sugeng Pangestu-1.pdf';
-    link.download = 'CV ATS Sugeng Pangestu-1.pdf';
+    link.href = '/cv/CV ATS Sugeng Pangestu Final.pdf';
+    link.download = 'CV ATS Sugeng Pangestu Final.pdf';
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
